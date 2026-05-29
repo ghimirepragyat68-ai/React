@@ -1,9 +1,12 @@
-import Navbar from "./Component/Navbar"
+import { HeroSection, Navbar } from "./Component"
+
+
 
 const App = () => {
   return (
     <div>
       <Navbar />
+      <HeroSection/>
     </div>
   )
 }

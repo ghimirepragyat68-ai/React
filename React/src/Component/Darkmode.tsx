@@ -11,6 +11,9 @@ const Darkmode = () => {
         if (theme === "dark" ){
             element.classList.add ("dark");
             localStorage.setItem("theme","light")
+        }else{
+            element.classList.remove ("dark")
+            localStorage.setItem("theme" , "light")
         }
     },[theme])
   return (
