@@ -6,8 +6,8 @@ import { useState } from "react";
 import { IoMdClose } from "react-icons/io";
 import { CiMenuBurger } from "react-icons/ci";
 import ResponsiveMenu from "./ResponsiveMenu";
-import { Logo } from "../image";
-import { Navlink } from "../constant/Navlink";
+import { Logo } from "../../image";
+import { Navlink } from "../../constant/Navlink";
 
 const Navbar = () => {
   const [showMenu, setMenu] = useState(false);

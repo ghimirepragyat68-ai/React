@@ -1,5 +1,5 @@
-import { Navlink } from "../constant/Navlink"
-import { Logo } from "../image"
+import { Navlink } from "../../constant/Navlink"
+import { Logo } from "../../image"
 
 type ResponsiveMenuProps = {
     showMenu: boolean

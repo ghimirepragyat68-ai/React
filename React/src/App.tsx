@@ -1,4 +1,5 @@
 import { HeroSection, Navbar } from "./Component"
+import Feature from "./Component/Feature/Feature"
 
 
 
@@ -7,6 +8,7 @@ const App = () => {
     <div>
       <Navbar />
       <HeroSection/>
+      <Feature/>
     </div>
   )
 }
